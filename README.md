@@ -12,7 +12,7 @@
 <!-- 动态打字机标语 -->
 <a href="https://github.com/liujinyang681-sudo">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=10B981&center=true&vCenter=true&width=760&height=42&lines=%E2%9A%A1+Zero-Dependency+Developer+Tools+%26+Native+Runtimes;%F0%9F%A6%80+Rust+Native+%C2%B7+Ultra-Lightweight+Offline+Software;%F0%9F%9B%A0%EF%B8%8F+Creator+of+MiniDeck+%26+MilkFrog+Format;%E2%9C%A8+Clean-Room+Architecture+%C2%B7+Performance+Without+Bloat"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=F59E0B&center=true&vCenter=true&width=760&height=42&lines=%F0%9F%90%B8+Creator+of+MilkFrog+Format+%C2%B7+~2.6MB+Rust+Converter;%F0%9F%A6%80+Rust+Native+%C2%B7+Ultra-Lightweight+Offline+Software;%E2%9A%A1+Zero-Dependency+Developer+Tools+%26+Native+Runtimes;%E2%9C%A8+Clean-Room+Architecture+%C2%B7+Performance+Without+Bloat"
     alt="Typing SVG"
   />
 </a>
@@ -35,7 +35,7 @@
 你好，我是 **ljy67**（`@liujinyang681-sudo`），一名热衷于**极致轻量、零依赖与原生高性能**的开发者与开源作者。  
 Hi there! I'm **ljy67**, an independent developer focused on **zero-dependency runtimes, blazing-fast Rust native tools, and clean-room engineering**.
 
-- 🔭 **当前主力维护**：[**MiniDeck**](https://github.com/liujinyang681-sudo/minideck)（零依赖微信小程序双线程浏览器调试工作台）与 [**奶蛙格式 · MilkFrog Format**](https://github.com/liujinyang681-sudo/milkfrog-format)（~2.6 MB 纯 Rust 离线万能文件转换器）
+- 🔭 **当前主力维护**：[**奶蛙格式 · MilkFrog Format**](https://github.com/liujinyang681-sudo/milkfrog-format)（~2.6 MB 纯 Rust 离线万能文件转换器）与 [**MiniDeck**](https://github.com/liujinyang681-sudo/minideck)（零依赖微信小程序双线程浏览器调试工作台）
 - ⚡ **工程信条**：拒绝臃肿的 GB 级套壳与黑盒依赖，偏好用 **Rust** 与 **纯标准 Web/Node.js API** 从零构建秒开、透明、可离线运行的生产力工具
 - 🧩 **关注方向**：编译管线与 AST、浏览器双线程沙箱与增量 DOM Diff、多核并行计算（Rayon / LTO 体积优化）、无头 E2E 自动化测试
 - 💬 **欢迎交流**：欢迎在任意项目仓库提 Issue / PR，一起探讨轻量化架构与开发者工具设计
@@ -45,8 +45,8 @@ const ljy67 = {
   role: "Systems & DevTools Builder",
   languages: ["Rust", "JavaScript", "TypeScript", "HTML/CSS", "PowerShell / Shell"],
   flagship: {
-    minideck: "Zero-dep WeChat Mini Program dual-thread browser runtime & IDE",
     milkfrog: "~2.6 MB pure Rust offline universal file converter (2.57x~60x faster)",
+    minideck: "Zero-dep WeChat Mini Program dual-thread browser runtime & IDE",
   },
   principles: ["Zero-Dependency", "Offline-First", "Clean-Room Reimplementation", "No Bloat"],
 };
@@ -58,27 +58,6 @@ const ljy67 = {
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 <a href="https://github.com/liujinyang681-sudo/minideck">MiniDeck</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/v/release/liujinyang681-sudo/minideck?style=flat-square&color=10b981&label=Release" alt="MiniDeck Release" />
-        <img src="https://img.shields.io/github/stars/liujinyang681-sudo/minideck?style=flat-square&color=f59e0b" alt="MiniDeck Stars" />
-        <img src="https://img.shields.io/badge/Dependencies-Zero-18181b?style=flat-square" alt="Zero Deps" />
-      </p>
-      <p><strong>零依赖、纯开源的微信小程序浏览器双线程运行时与桌面级调试工作台</strong><br />
-      <sub>Zero-dependency dual-thread WeChat Mini Program browser runtime &amp; desktop IDE workbench.</sub></p>
-      <ul>
-        <li>⚡ <strong>秒开零依赖</strong>：纯 Node.js + 标准 Web API 自研 WXML AST / WXSS <code>rpx</code> 编译器，免装微信开发者工具与扫码</li>
-        <li>🧬 <strong>真实双线程隔离</strong>：独立 <code>AppService</code> + 10 层 <code>WebView</code> iframe 栈 + Keyed 增量 DOM Diff + 细粒度 HMR</li>
-        <li>📱 <strong>桌面 IDE 工作台</strong>：32+ 校准机型库、交互式元素审查器、内置编辑器（Studio / Preview 同源双版本）与局域网扫码</li>
-        <li>🤖 <strong>原生 E2E 与静态构建</strong>：内置 Playwright 无头测试 Fixture 及纯静态站点一键打包</li>
-      </ul>
-      <p>
-        <a href="https://github.com/liujinyang681-sudo/minideck"><strong>📂 项目主页</strong></a> ·
-        <a href="https://github.com/liujinyang681-sudo/minideck/blob/main/docs/architecture.md">📘 架构白皮书</a> ·
-        <a href="https://github.com/liujinyang681-sudo/minideck/releases/latest">⬇️ 下载发行包</a>
-      </p>
-    </td>
     <td width="50%" valign="top">
       <h3>🐸 <a href="https://github.com/liujinyang681-sudo/milkfrog-format">奶蛙格式 · MilkFrog Format</a></h3>
       <p>
@@ -98,6 +77,27 @@ const ljy67 = {
         <a href="https://github.com/liujinyang681-sudo/milkfrog-format"><strong>📂 项目主页</strong></a> ·
         <a href="https://github.com/liujinyang681-sudo/milkfrog-format#%E5%AE%9E%E6%B5%8B%E8%BD%AC%E6%8D%A2%E9%80%9F%E5%BA%A6%E5%A4%A7%E5%B9%85%E9%A2%86%E5%85%88">⚡ 实测对比</a> ·
         <a href="https://github.com/liujinyang681-sudo/milkfrog-format/releases/latest">⬇️ 下载绿色版</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 <a href="https://github.com/liujinyang681-sudo/minideck">MiniDeck</a></h3>
+      <p>
+        <img src="https://img.shields.io/github/v/release/liujinyang681-sudo/minideck?style=flat-square&color=10b981&label=Release" alt="MiniDeck Release" />
+        <img src="https://img.shields.io/github/stars/liujinyang681-sudo/minideck?style=flat-square&color=f59e0b" alt="MiniDeck Stars" />
+        <img src="https://img.shields.io/badge/Dependencies-Zero-18181b?style=flat-square" alt="Zero Deps" />
+      </p>
+      <p><strong>零依赖、纯开源的微信小程序浏览器双线程运行时与桌面级调试工作台</strong><br />
+      <sub>Zero-dependency dual-thread WeChat Mini Program browser runtime &amp; desktop IDE workbench.</sub></p>
+      <ul>
+        <li>⚡ <strong>秒开零依赖</strong>：纯 Node.js + 标准 Web API 自研 WXML AST / WXSS <code>rpx</code> 编译器，免装微信开发者工具与扫码</li>
+        <li>🧬 <strong>真实双线程隔离</strong>：独立 <code>AppService</code> + 10 层 <code>WebView</code> iframe 栈 + Keyed 增量 DOM Diff + 细粒度 HMR</li>
+        <li>📱 <strong>桌面 IDE 工作台</strong>：32+ 校准机型库、交互式元素审查器、内置编辑器（Studio / Preview 同源双版本）与局域网扫码</li>
+        <li>🤖 <strong>原生 E2E 与静态构建</strong>：内置 Playwright 无头测试 Fixture 及纯静态站点一键打包</li>
+      </ul>
+      <p>
+        <a href="https://github.com/liujinyang681-sudo/minideck"><strong>📂 项目主页</strong></a> ·
+        <a href="https://github.com/liujinyang681-sudo/minideck/blob/main/docs/architecture.md">📘 架构白皮书</a> ·
+        <a href="https://github.com/liujinyang681-sudo/minideck/releases/latest">⬇️ 下载发行包</a>
       </p>
     </td>
   </tr>
