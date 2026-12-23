@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="960" height="64" fill="none">
+  <defs>
+    <linearGradient id="footer-line-light" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#059669" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#EA580C" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="12" width="958" height="44" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="40" y="11" width="880" height="2" rx="1" fill="url(#footer-line-light)"/>
+  <text x="480" y="39" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">CRAFTED WITH ZERO BLOAT · PERFORMANCE &amp; CLEAN ARCHITECTURE FIRST · THANKS FOR VISITING</text>
+</svg>

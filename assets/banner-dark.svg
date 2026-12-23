@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" fill="none">
+  <defs>
+    <pattern id="dot-grid-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#262C36"/>
+    </pattern>
+    <linearGradient id="bg-grad-dark" x1="0" y1="0" x2="960" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111620"/>
+      <stop offset="100%" stop-color="#0E1519"/>
+    </linearGradient>
+    <linearGradient id="accent-bar-dark" x1="0" y1="24" x2="0" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <radialGradient id="glow-emerald" cx="0.16" cy="0.5" r="0.35">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-orange" cx="0.88" cy="0.28" r="0.32">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title-grad-dark" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      .status-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+      .emblem-float { animation: floatSlow 4.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- 精密炭黑工程画板 -->
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#bg-grad-dark)" stroke="#262C36" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#dot-grid-dark)" opacity="0.85"/>
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#glow-emerald)"/>
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#glow-orange)"/>
+
+  <!-- 左侧三色渐变工程状态条（呼应 JS/Web + Systems + Rust） -->
+  <rect x="1" y="28" width="4.5" height="184" rx="2.25" fill="url(#accent-bar-dark)"/>
+
+  <!-- 顶部终端状态栏微装饰 -->
+  <g transform="translate(216, 30)">
+    <circle cx="5" cy="7" r="4" fill="#10B981" class="status-dot"/>
+    <text x="16" y="11" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4">ONLINE · OPEN SOURCE BUILDER · ZERO-DEPENDENCY CRAFT</text>
+  </g>
+  <g transform="translate(772, 26)">
+    <rect x="0" y="0" width="154" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="77" y="14.5" text-anchor="middle" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">@liujinyang681-sudo</text>
+  </g>
+
+  <!-- 左侧双核工程徽章（象征 Rust 原生性能 + Web/Node 运行时架构） -->
+  <g transform="translate(48, 52)" class="emblem-float">
+    <rect x="0" y="0" width="136" height="136" rx="24" fill="#141923" stroke="#2D3545" stroke-width="1.8"/>
+    <!-- 内部坐标系参考线 -->
+    <line x1="16" y1="68" x2="120" y2="68" stroke="#212836" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="68" y1="16" x2="68" y2="120" stroke="#212836" stroke-width="1" stroke-dasharray="3 3"/>
+    <!-- 后端/系统内核卡片（左） -->
+    <rect x="22" y="34" width="52" height="68" rx="8" fill="#1C2331" stroke="#F97316" stroke-width="2"/>
+    <line x1="32" y1="49" x2="54" y2="49" stroke="#FB923C" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="32" y1="60" x2="62" y2="60" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="32" y1="71" x2="49" y2="71" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="32" y="81" width="18" height="10" rx="2.5" fill="#F97316" fill-opacity="0.25" stroke="#F97316" stroke-width="1"/>
+    <!-- 前端/工作台核心卡片（右） -->
+    <rect x="58" y="24" width="56" height="88" rx="9" fill="#0F141C" stroke="#10B981" stroke-width="2.6"/>
+    <line x1="70" y1="39" x2="102" y2="39" stroke="#10B981" stroke-width="2.6" stroke-linecap="round"/>
+    <rect x="70" y="50" width="32" height="20" rx="4" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-width="1.3"/>
+    <path d="M78 60 L83 64 L94 55" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="70" y="77" width="13" height="14" rx="3" fill="#1C2331" stroke="#3B4559" stroke-width="1.2"/>
+    <rect x="89" y="77" width="13" height="14" rx="3" fill="#1C2331" stroke="#3B4559" stroke-width="1.2"/>
+    <line x1="78" y1="101" x2="94" y2="101" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- 双线程桥接节点 -->
+    <circle cx="58" cy="68" r="6" fill="#06B6D4" stroke="#0D1117" stroke-width="2.5"/>
+  </g>
+
+  <!-- 主标题与身份标签 -->
+  <text x="216" y="108" fill="url(#title-grad-dark)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Hi, I'm ljy67</text>
+
+  <g transform="translate(544, 73)">
+    <rect x="0" y="0" width="150" height="28" rx="6" fill="#0F2922" stroke="#10B981" stroke-width="1.1"/>
+    <text x="75" y="18.5" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Systems &amp; DevTools</text>
+  </g>
+
+  <!-- 副标题 -->
+  <text x="218" y="144" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="17" font-weight="400">专注极致轻量、零依赖与高性能的开发者工具与原生离线软件</text>
+
+  <!-- 底部四个核心能力标签 -->
+  <g transform="translate(218, 168)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500">
+    <rect x="0" y="0" width="138" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="15" cy="14" r="3.5" fill="#F97316"/>
+    <text x="27" y="18" fill="#E6EDF3">Rust Native</text>
+
+    <rect x="148" y="0" width="154" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="163" cy="14" r="3.5" fill="#10B981"/>
+    <text x="175" y="18" fill="#E6EDF3">Zero-Dep Runtime</text>
+
+    <rect x="312" y="0" width="152" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="327" cy="14" r="3.5" fill="#06B6D4"/>
+    <text x="339" y="18" fill="#E6EDF3">Browser IDE / HMR</text>
+
+    <rect x="474" y="0" width="146" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="489" cy="14" r="3.5" fill="#A855F7"/>
+    <text x="501" y="18" fill="#E6EDF3">Offline-First CLI</text>
+  </g>
+</svg>
